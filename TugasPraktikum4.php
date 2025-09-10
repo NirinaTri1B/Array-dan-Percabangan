@@ -6,7 +6,41 @@ class BangunRuang {
     public $jariJari;
     public $tinggi;
 
-// Constructor otomatis dipanggil saat object dibuat
+    // Setter untuk mengubah / mengambil nilai properti
+    public function setJenis($jenis) {
+        $this->jenis = $jenis;
+    }
+
+    public function setSisi($sisi) {
+        $this->sisi = $sisi;
+    }
+    
+    public function setJariJari($jariJari) {
+        $this->jariJari = $jariJari;
+    }
+    
+    public function setTinggi($tinggi) {
+        $this->tinggi = $tinggi;
+    }
+
+    // Getter untuk mendapatkan nilai properti
+    public function getJenis() {
+        return $this->jenis;
+    }
+    
+    public function getSisi() {
+        return $this->sisi;
+    }
+    
+    public function getJariJari() {
+        return $this->jariJari;
+    }
+    
+    public function getTinggi() {
+        return $this->tinggi;
+    }
+
+    // Constructor otomatis dipanggil saat object dibuat
     public function __construct($jenis, $sisi, $jariJari, $tinggi) {
         $this->jenis = $jenis;
         $this->sisi = $sisi;
@@ -14,7 +48,7 @@ class BangunRuang {
         $this->tinggi = $tinggi;
     }
 
-// FUNCTION + PERCABANGAN
+    // FUNCTION + PERCABANGAN 
     public function hitungVolume() {
         if ($this->jenis == "Bola") {
             return (4/3) * pi() * pow($this->jariJari, 3); 
